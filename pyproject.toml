@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autogen-commit"
+version = "0.1.0"
+description = "Generate commit messages using local LLMs via Ollama"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Sayantan", email = "sayantanbhow@gmail.com"}
+]
+dependencies = [
+    "gitpython>=3.1.40",
+    "requests>=2.31.0",
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+autogen-commit = "cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

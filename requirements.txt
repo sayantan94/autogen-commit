@@ -1,0 +1,6 @@
+# Core dependencies
+gitpython>=3.1.40
+requests>=2.31.0
+
+# CLI and interaction
+rich>=13.7.0
